@@ -1,0 +1,25 @@
+# HRIS API - Requirements
+# Core Framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+
+# Validation & Settings
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+email-validator>=2.0.0
+
+# Security (untuk implementasi auth nanti)
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Testing
+pytest>=7.4.0
+httpx>=0.25.0
+
+# Development
+python-multipart>=0.0.6
