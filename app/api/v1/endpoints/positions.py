@@ -1,4 +1,16 @@
-# app/api/v1/endpoints/positions.py
+"""
+FILE: endpoints/positions.py
+KEGUNAAN: Endpoint REST API untuk mengelola data Position (jabatan)
+BERPENGARUH KE: api/v1/__init__.py, crud.py, schemas/position.py
+
+Endpoints:
+  GET    /api/v1/positions           → Ambil semua positions
+  GET    /api/v1/positions/{id}      → Ambil position by ID  
+  POST   /api/v1/positions           → Buat position baru
+  PUT    /api/v1/positions/{id}      → Update position
+  DELETE /api/v1/positions/{id}      → Hapus position
+"""
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from typing import List
@@ -7,6 +19,7 @@ from app.database import SessionLocal
 from app.schemas.position import PositionCreate, PositionUpdate, PositionResponse
 from app import crud
 
+# Router untuk endpoint positions
 router = APIRouter()
 
 

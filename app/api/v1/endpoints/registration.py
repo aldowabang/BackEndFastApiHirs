@@ -1,4 +1,16 @@
-# app/api/v1/endpoints/registration.py
+"""
+FILE: endpoints/registration.py
+KEGUNAAN: Endpoint untuk registrasi User + Employee sekaligus
+BERPENGARUH KE: api/v1/__init__.py, crud.py, schemas/registration.py
+
+Endpoint ini memungkinkan pendaftaran karyawan baru dalam satu request.
+Ini membuat akun user DAN data kepegawaian sekaligus, lebih praktis
+daripada harus membuat user dulu baru employee.
+
+Endpoints:
+  POST /api/v1/register/employee → Registrasi user + employee
+"""
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
@@ -8,6 +20,7 @@ from app.models.user import User
 from app.models.employee import Employee
 from app import crud
 
+# Router untuk endpoint registration
 router = APIRouter()
 
 

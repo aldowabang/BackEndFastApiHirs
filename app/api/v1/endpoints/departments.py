@@ -1,4 +1,16 @@
-# app/api/v1/endpoints/departments.py
+"""
+FILE: endpoints/departments.py
+KEGUNAAN: Endpoint REST API untuk mengelola data Department (departemen)
+BERPENGARUH KE: api/v1/__init__.py, crud.py, schemas/department.py
+
+Endpoints:
+  GET    /api/v1/departments           → Ambil semua departments
+  GET    /api/v1/departments/{id}      → Ambil department by ID  
+  POST   /api/v1/departments           → Buat department baru
+  PUT    /api/v1/departments/{id}      → Update department
+  DELETE /api/v1/departments/{id}      → Hapus department
+"""
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from typing import List
@@ -7,6 +19,7 @@ from app.database import SessionLocal
 from app.schemas.department import DepartmentCreate, DepartmentUpdate, DepartmentResponse
 from app import crud
 
+# Router untuk endpoint departments
 router = APIRouter()
 
 

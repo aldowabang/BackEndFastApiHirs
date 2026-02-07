@@ -74,3 +74,37 @@ Server akan berjalan di `http://localhost:8000`.
 Dokumentasi interaktif (Swagger UI) tersedia secara otomatis di:
 - **Swagger UI**: [http://localhost:8000/docs](http://localhost:8000/docs)
 - **ReDoc**: [http://localhost:8000/redoc](http://localhost:8000/redoc)
+
+
+fastApiV2/
+├── .env                    # Variabel environment (rahasia)
+├── .env.example            # Contoh variabel environment
+├── .gitignore              # Daftar file yang diabaikan git
+├── requirements.txt        # Daftar dependensi Python
+├── README.md               # Dokumentasi proyek
+├── app/
+│   ├── main.py             # Entry point aplikasi
+│   ├── database.py         # Konfigurasi koneksi database
+│   ├── crud.py             # Operasi CRUD (Create, Read, Update, Delete)
+│   ├── core/
+│   │   └── config.py       # Konfigurasi global aplikasi
+│   ├── models/             # Model database (struktur tabel)
+│   │   ├── user.py
+│   │   ├── employee.py
+│   │   ├── department.py
+│   │   └── position.py
+│   ├── schemas/            # Schema validasi request/response
+│   │   ├── user.py
+│   │   ├── employee.py
+│   │   ├── department.py
+│   │   ├── position.py
+│   │   └── registration.py
+│   └── api/v1/
+│       ├── __init__.py     # Router utama API v1
+│       └── endpoints/       # Endpoint API
+│           ├── users.py
+│           ├── employees.py
+│           ├── departments.py
+│           ├── positions.py
+│           └── registration.py
+└── tests/                  # Unit test

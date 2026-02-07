@@ -1,4 +1,16 @@
-# app/api/v1/endpoints/employees.py
+"""
+FILE: endpoints/employees.py
+KEGUNAAN: Endpoint REST API untuk mengelola data Employee (kepegawaian)
+BERPENGARUH KE: api/v1/__init__.py, crud.py, schemas/employee.py
+
+Endpoints:
+  GET    /api/v1/employees           → Ambil semua employees
+  GET    /api/v1/employees/{id}      → Ambil employee by ID  
+  POST   /api/v1/employees           → Buat employee baru
+  PUT    /api/v1/employees/{id}      → Update employee
+  DELETE /api/v1/employees/{id}      → Hapus employee
+"""
+
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 from typing import List
@@ -7,6 +19,7 @@ from app.database import SessionLocal
 from app.schemas.employee import EmployeeCreate, EmployeeUpdate, EmployeeResponse
 from app import crud
 
+# Router untuk endpoint employees
 router = APIRouter()
 
 
