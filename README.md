@@ -76,7 +76,7 @@ Dokumentasi interaktif (Swagger UI) tersedia secara otomatis di:
 - **ReDoc**: [http://localhost:8000/redoc](http://localhost:8000/redoc)
 
 
-fastApiV2/
+<!-- fastApiV2/
 ├── .env                    # Variabel environment (rahasia)
 ├── .env.example            # Contoh variabel environment
 ├── .gitignore              # Daftar file yang diabaikan git
@@ -107,4 +107,4 @@ fastApiV2/
 │           ├── departments.py
 │           ├── positions.py
 │           └── registration.py
-└── tests/                  # Unit test
+└── tests/                  # Unit test -->
